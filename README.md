@@ -15,7 +15,7 @@ This is an opinionated [Nix](https://nixos.org/) [flake](https://nixos.wiki/wiki
 
 As well as the following [Scala.js](https://www.scala-js.org/) dependencies:
 
-* [Node.js](https://nodejs.org/) 24
+* [Node.js](https://nodejs.org/) 26
 
 As well as the following [Scala Native](https://scala-native.org/) dependencies:
 

@@ -38,8 +38,11 @@ let
           # devshell's own jdk, which is the point of them being here.
         };
 
+      # Only the nodejs put on the path in flake.nix: overriding `nodejs` itself
+      # would change every package that builds with it, which then misses the
+      # binary cache and gets built locally.
       nodejsOverlay = final: _: {
-        nodejs = final.nodejs_24;
+        nodejs-preferred = final.nodejs_26;
       };
     in
     [
